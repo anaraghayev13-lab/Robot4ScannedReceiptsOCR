@@ -1,0 +1,6 @@
+{
+  "Name": "Robot 4 Scan Receipts OCR",
+  "ProjectType": "Process",
+  "Description": "Scan scanned receipts using OCR and stores values in txt file",
+  "MainFile": "Main.xaml"
+}
